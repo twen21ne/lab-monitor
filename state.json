@@ -1,12 +1,6 @@
 {
   "history": [
     {
-      "timestamp": 1794689725,
-      "price": 0.033,
-      "funding_rate": 5e-05,
-      "open_interest": 6787923.767319749
-    },
-    {
       "timestamp": 1794702789,
       "price": 0.032,
       "funding_rate": 5e-05,
@@ -599,6 +593,12 @@
       "price": 0.02,
       "funding_rate": 5e-05,
       "open_interest": 4816886.493570959
+    },
+    {
+      "timestamp": 1797747621,
+      "price": 0.02,
+      "funding_rate": 5e-05,
+      "open_interest": 4743470.06668559
     }
   ],
   "previously_triggered": false,
